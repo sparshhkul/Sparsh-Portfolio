@@ -1,0 +1,26 @@
+SPARSH KULSHRESTHA    /    MOTION PORTFOLIO
+
+OPEN
+Extract the ZIP completely on Windows. Open site/index.html in Chrome or Edge.
+Keep the files together. All fonts, JavaScript, visuals and the résumé are local.
+No npm, terminal, API key, Ollama service or GPU configuration is required.
+
+EXPLORE
+The green code helix stays on Home. The AI processor appears in AI Lab. The neural map accompanies Behind the code. On phones the animation sits beneath the section text. Move your pointer to adjust the viewing angle. Enable reduced motion in your operating system for still images.
+The coding example runs entirely in the browser. Visitors cannot connect to your laptop or Ollama.
+The site renders each visible animation with WebGL and uses a separate video for each section if WebGL is unavailable or slow.
+
+DEPLOY
+Upload only the site folder to Netlify. Its top level contains index.html. Test on a preview URL first. Retain the previous version until you approve the new deployment.
+The local file opens an email draft. The hosted form submits the visitor’s name, email and message through FormSubmit to sparshkul25@gmail.com. Send a test from the deployed URL, confirm the activation email (also check Spam), then send a second test and check delivery. Repeat if you change domains. Help at https://formsubmit.co/help
+
+EDIT
+index.html       Text, links and email form
+style.css        Layout, typography and colors
+app.js           Case studies, project animations and coding demo
+universe.js      WebGL geometry, shaders, controls, timings and fallback
+three.min.js     Bundled Three.js, MIT license in three-license.txt
+helix, processor and neural JPG and MP4 files    Still images and fallback loops
+Sparsh-Kulshrestha.pdf    Public résumé with phone omitted
+
+If changing the contact address, update both index.html and app.js.
